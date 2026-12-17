@@ -1,4 +1,4 @@
-# Análise de Degradação de Baterias de Lítio (NASA) | Previsão de Vida Útil e Power BI
+# Análise de Degradação de Baterias de Lítio (NASA) | Previsão de Vida Útil 
 
 Projeto de análise exploratória, modelagem preditiva de capacidade/vida útil (**SoH** e **RUL**) e preparação de dados para visualização executiva no **Power BI**, utilizando dados reais de envelhecimento de células de íons de lítio da **NASA Prognostics Center of Excellence (PCoE)**.
 
@@ -58,8 +58,6 @@ Investigar como a capacidade das baterias se degrada ao longo dos ciclos de carg
 ```text
 analise-degradacao-baterias-nasa./
 ├── data/
-│   ├── baterias_historico_powerbi.csv   # Tabela fato: histórico + previsões + RUL por ciclo
-│   └── baterias_resumo_powerbi.csv      # Tabela resumo: KPIs, EOL real/previsto e métricas
 ├── images/
 │   ├── degradacao_baterias.png
 │   └── previsao_real_vs_modelo.png

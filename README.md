@@ -32,4 +32,35 @@ Investigar como a capacidade das baterias se degrada ao longo dos ciclos de carg
 | **B0018** | 1.341 | 0.00392 | 45 | 97 | 0.919 | 0.0948 | 0.0974 |
 
 ### Principais Insights
-- **Degradação mais acelerada:** `B0006` apresentou a maior taxa média de perda (`0.00509 Ah/ciclo`)
+- **Degradação mais acelerada:** `B0006` apresentou a maior taxa média de perda (`0.00509 Ah/ciclo`) e a menor capacidade final (`1.186 Ah`).
+- **Maior durabilidade:** `B0007` perdeu apenas `0.00275 Ah/ciclo` e encerrou o período acima do limite de EOL (`1.432 Ah`).
+- **Média até 80% de SoH (`1.6 Ah`):** **`67,2` ciclos** (com a `B0018` cruzando mais cedo, no ciclo `45`).
+- **Comportamento do modelo:** a regressão linear capturou bem a tendência de `B0005` (`MAE: 0.0309 Ah`) e `B0007` (`MAE: 0.0365 Ah`). Já `B0006` e `B0018` tiveram erros maiores (`0.0819` e `0.0948 Ah`), evidenciando comportamento não linear e picos temporários de recuperação de capacidade.
+
+---
+
+## Visualizações
+
+### Degradação da Capacidade por Ciclo
+[images/degradacao_baterias.png]
+
+### Real vs. Previsão Linear (Split Temporal 80/20)
+[images/previsao_real_vs_modelo.png]
+
+---
+
+## Estrutura do Repositório
+
+```text
+analise-degradacao-baterias-nasa/
+├── data/
+│   ├── baterias_historico_powerbi.csv   # Tabela fato: histórico + previsões + RUL por ciclo
+│   └── baterias_resumo_powerbi.csv      # Tabela resumo: KPIs, EOL real/previsto e métricas
+├── images/
+│   ├── degradacao_baterias.png
+│   └── previsao_real_vs_modelo.png
+├── notebooks/
+│   └── analise_degradacao_baterias.ipynb
+├── powerbi/
+│   └── dashboard_baterias.pbix          # Em construção / dashboard interativo
+└── README.md

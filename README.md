@@ -44,6 +44,7 @@ Investigar como a capacidade das baterias se degrada ao longo dos ciclos de carg
 ### Degradação da Capacidade por Ciclo
 [images/degradacao_baterias.png]
 
+
 ### Real vs. Previsão Linear (Split Temporal 80/20)
 [images/previsao_real_vs_modelo.png]
 

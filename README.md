@@ -1,6 +1,6 @@
 # Análise de Degradação de Baterias de Lítio (NASA) | Previsão de Vida Útil 
 
-Projeto de análise exploratória, modelagem preditiva de capacidade/vida útil (**SoH** e **RUL**) e utilizando dados reais de envelhecimento de células de íons de lítio da **NASA Prognostics Center of Excellence (PCoE)**.
+Projeto de análise exploratória, modelagem preditiva de capacidade/vida útil (**SoH** e **RUL**) utilizando dados reais de envelhecimento de células de íons de lítio da **NASA Prognostics Center of Excellence (PCoE)**.
 
 ---
 
@@ -62,6 +62,6 @@ analise-degradacao-baterias-nasa./
 │   ├── degradacao_baterias.png
 │   └── previsao_real_vs_modelo.png
 ├── notebooks/
-│   └── analise_degradacao_baterias.ipynbo
+│   └── analise_degradacao_baterias.ipynb
 └── README.md
 ```

@@ -41,7 +41,7 @@ Investigar como a capacidade das baterias se degrada ao longo dos ciclos de carg
 
 ## Visualizações
 
-### Degradação da Capa
+### Degradação da Capacidade por Ciclo
 <img src="images/degradacao_baterias.png" alt="Degradação das baterias" width="100%">
 
 

@@ -52,10 +52,11 @@ Investigar como a capacidade das baterias se degrada ao longo dos ciclos de carg
 
 ---
 
+
 ## Estrutura do Repositório
 
 ```text
-analise-degradacao-baterias-nasa/
+analise-degradacao-baterias-nasa./
 ├── data/
 │   ├── baterias_historico_powerbi.csv   # Tabela fato: histórico + previsões + RUL por ciclo
 │   └── baterias_resumo_powerbi.csv      # Tabela resumo: KPIs, EOL real/previsto e métricas
@@ -67,3 +68,4 @@ analise-degradacao-baterias-nasa/
 ├── powerbi/
 │   └── dashboard_baterias.pbix          # Em construção / dashboard interativo
 └── README.md
+```
